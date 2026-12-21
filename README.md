@@ -5,11 +5,6 @@
 **Analyste cybersécurité GRC · Blue Team & DFIR · HTB CDSA**
 *GRC cybersecurity analyst · Blue Team & DFIR · HTB CDSA*
 
-<!-- Liens à compléter / links to fill in:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](LIEN_LINKEDIN)
-[![Root-Me](https://img.shields.io/badge/Root--Me-000000?style=for-the-badge&logoColor=white)](LIEN_ROOTME)
--->
-
 </div>
 
 ---
